@@ -1,0 +1,273 @@
+@import url('https://fonts.googleapis.com/css2?family=Doto:wght@700;900&family=Space+Grotesk:wght@400;500&display=swap');
+
+:root {
+    --bg: #f1f0eb;
+    --card: #ffffff;
+    --text: #111111;
+    --muted: #8a8a85;
+    --line: #e3e2dc;
+    --leaf: #4e7a3c;
+    --leaf-soft: #e4ecd9;
+    --clay: #b0532c;
+    --radius: 24px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Space Grotesk', sans-serif;
+    color: var(--text);
+    background-color: var(--bg);
+    background-image: radial-gradient(#d6d5ce 1px, transparent 1px);
+    background-size: 16px 16px;
+}
+
+.container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 48px 20px;
+}
+
+h1 {
+    margin: 0 0 32px;
+    font-family: 'Doto', monospace;
+    font-weight: 900;
+    font-size: 40px;
+    line-height: 1.1;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+h2 {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--muted);
+}
+
+.card {
+    padding: 28px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+}
+
+.card h2 {
+    margin-bottom: 20px;
+}
+
+.field {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 14px 18px;
+    font: inherit;
+    color: var(--text);
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    outline: none;
+}
+
+input:focus,
+select:focus {
+    border-color: var(--leaf);
+    background: var(--card);
+}
+
+button {
+    width: 100%;
+    margin-top: 6px;
+    padding: 16px;
+    font: inherit;
+    font-weight: 500;
+    color: #f1f0eb;
+    background: var(--text);
+    border: none;
+    border-radius: 999px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: var(--leaf);
+}
+
+.error {
+    margin: 8px 0 0;
+    font-size: 14px;
+    color: var(--clay);
+}
+
+#clientError {
+    margin: 0 0 12px;
+}
+
+.notice {
+    margin-bottom: 20px;
+    padding: 24px 28px;
+    background: var(--leaf-soft);
+    border-radius: var(--radius);
+    color: var(--leaf);
+}
+
+.notice p {
+    margin: 4px 0;
+}
+
+.notice .notice__title {
+    margin: 0 0 12px;
+    font-family: 'Doto', monospace;
+    font-weight: 900;
+    font-size: 24px;
+    text-transform: uppercase;
+    color: var(--text);
+}
+
+.list {
+    margin-top: 40px;
+}
+
+.list__head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 14px;
+    padding-left: 20px;
+}
+
+.list__head select {
+    width: auto;
+    padding: 10px 16px;
+    background: var(--card);
+    border-radius: 999px;
+    cursor: pointer;
+}
+
+.plants {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.plant {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 10px;
+    padding: 18px 20px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+}
+
+.plant__meta {
+    font-size: 14px;
+    color: var(--muted);
+    white-space: nowrap;
+}
+
+.plant--stack {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.plant__top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.badge {
+    padding: 4px 12px;
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--muted);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+}
+
+.badge--succulent {
+    color: var(--leaf);
+    border-color: var(--leaf);
+}
+
+.label--water {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 14px;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--leaf);
+    background: var(--leaf-soft);
+    border-radius: 999px;
+}
+
+.label--water::before {
+    content: '';
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--leaf);
+}
+
+.summary {
+    margin: 24px 0 0;
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background: var(--text);
+    color: #f1f0eb;
+    border-radius: var(--radius);
+}
+
+.summary strong {
+    font-family: 'Doto', monospace;
+    font-weight: 900;
+    font-size: 56px;
+    line-height: 1;
+    color: #a8c98f;
+}
+
+.group {
+    margin-top: 16px;
+}
+
+.names {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.names li {
+    padding: 8px 16px;
+    background: var(--leaf-soft);
+    color: var(--leaf);
+    border-radius: 999px;
+}

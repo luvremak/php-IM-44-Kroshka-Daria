@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Каталог догляду за рослинами</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Каталог догляду за рослинами</h1>
+
+        <section class="section">
+            <div class="list__head">
+                <h2>Потребують поливу</h2>
+            </div>
+            <div id="needsWater"></div>
+        </section>
+
+        <section class="section">
+            <div class="list__head">
+                <h2>Мої рослини</h2>
+                <input type="text" id="search" class="search" placeholder="Пошук за назвою" autocomplete="off">
+            </div>
+            <div id="results"></div>
+        </section>
+
+        <form class="card section" id="addForm">
+            <h2>Додати рослину</h2>
+
+            <div class="field">
+                <label for="name">Назва</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+
+            <div class="field">
+                <label for="watering_interval_days">Інтервал поливу, днів</label>
+                <input type="number" id="watering_interval_days" name="watering_interval_days" min="1" step="1" required>
+            </div>
+
+            <div class="field">
+                <label for="last_watered_at">Останній полив</label>
+                <input type="date" id="last_watered_at" name="last_watered_at" required>
+            </div>
+
+            <p id="formMessage" class="message" hidden></p>
+
+            <button type="submit" class="btn btn--primary">Додати</button>
+        </form>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
